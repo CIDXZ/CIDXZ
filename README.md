@@ -19,4 +19,4 @@ Andhra University.
 **What I work with most:** Python, TypeScript, Next.js, LLM APIs and RAG, n8n, Cloudflare Workers, PyTorch and ONNX,
 Playwright.
 
-**Reach me:** [LinkedIn](https://www.linkedin.com/in/rahulnaidu-boddeti) or rahulnaidu3038@gmail.com
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/rahulnaidu3038) or rahulnaidu3038@gmail.com
