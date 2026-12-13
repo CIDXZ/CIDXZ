@@ -11,7 +11,7 @@ Andhra University.
 
 | Project | What it is |
 |---|---|
-| [hwp-parser](https://github.com/CIDXZ/hwp-parser) | Converts Korean HWP and HWPX documents to HTML, Markdown or plain text. Rust compiled to a 370 KB WebAssembly module, published on [npm](https://www.npmjs.com/package/hwp-parser) and [crates.io](https://crates.io/crates/hwp-parser), open source under MPL-2.0 |
+| [hwp-parser](https://github.com/CIDXZ/hwp-parser) | Lightweight converter for Korean HWP and HWPX documents to HTML, Markdown or plain text. Rust compiled to a 170 KB (gzipped) WebAssembly module that runs in the browser and in free Cloudflare Workers, 65 times smaller than the alternative. Published on [npm](https://www.npmjs.com/package/hwp-parser) and [crates.io](https://crates.io/crates/hwp-parser), open source under MPL-2.0 |
 | [oauth-app-guides](https://github.com/CIDXZ/oauth-app-guides) | An agent pipeline that researches how to set up an OAuth app for any provider and marks every claim as tested, sourced or uncertain |
 | [ordis-voice-assistant](https://github.com/CIDXZ/ordis-voice-assistant) | A push-to-talk voice assistant in a game character's voice, using voice models I fine-tuned, with a duet mode and Discord voice bots |
 | [warframe-market-toolkit](https://github.com/CIDXZ/warframe-market-toolkit) | A desktop trading desk that watches a game marketplace's live feed for deals and builds and sells item sets (showcase) |
